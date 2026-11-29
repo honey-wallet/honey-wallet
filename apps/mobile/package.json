@@ -19,7 +19,7 @@
     "icons": "node scripts/gen-app-icons.mjs"
   },
   "dependencies": {
-    "@dicebear/core": "^10.7.0",
+    "@dicebear/core": "^11.0.0",
     "@dicebear/styles": "^10.6.0",
     "@expo-google-fonts/comfortaa": "^0.4.2",
     "@expo/metro-runtime": "~57.0.18",
