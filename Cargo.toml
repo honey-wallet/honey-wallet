@@ -14,7 +14,7 @@ publish = false
 # No RPC provider, signer, KZG, serde or network features are enabled here.
 alloy-consensus = { version = "=2.1.1", default-features = false, features = ["std", "k256"] }
 alloy-eips = { version = "=2.1.1", default-features = false, features = ["std"] }
-alloy-primitives = { version = "=1.7.3", default-features = false, features = ["std"] }
+alloy-primitives = { version = "=1.8.1", default-features = false, features = ["std"] }
 chacha20poly1305 = "=0.10.1"
 zeroize = "1.9.1"
 anyhow = "1.0"
